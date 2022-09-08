@@ -23,3 +23,7 @@ View the parameters defined in the material definition
  View the parameters defined in the active profile
 
 ![View Active Profile](https://github.com/5axes/ProfilePlus/blob/main/wiki/analyse_profile.png)
+
+How to use and analyse the result. In this case we will analyse the values of the **Initial_Temperature** parameter.
+
+![how to analyse](https://github.com/5axes/ProfilePlus/blob/main/wiki/initial_temperature.svg)
