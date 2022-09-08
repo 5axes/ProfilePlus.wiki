@@ -95,7 +95,7 @@ All of this logic is handled by a number of classes. This section will explain h
 
 ## ContainerStack
 
-A ContainerStack is the basic "stack" concept. As the name implies, it's a stack of containers (InstanceContainer, DefinitionContainer, etc). As a rule of thumb, the bottom container in the stack is a DefinitionContainer and the stacks above it are InstanceContainers. This ensures that if no InstanceContainer overrides a value that the default value as set by the definition is used.
+A ContainerStack is the basic "stack" concept. As the name implies, it's a stack of containers (InstanceContainer, DefinitionContainer, etc). As a rule of thumb, the bottom container in the stack is a [DefinitionContainer](#DefinitionContainer) and the stacks above it are [InstanceContainers](#InstanceContainers). This ensures that if no **InstanceContainer** overrides a value that the default value as set by the **definition** is used.
 
 ### ExtruderStack
 
@@ -113,18 +113,18 @@ An InstanceContainer is an **unsorted** set of SettingInstance objects that toge
 
 ### DefinitionContainer
 
-A DefinitionContainer is an **unsorted** set of [SettingDefinition](#SettingDefinition) objects that together form the definition of an extruder or a printer. In order to define a single 3D printer, you will need two of these profiles (one to be used in the [ExtruderStack](#ExtruderStack) and one to be used in the [GlobalStack](#GlobalStack)). Note that settings that are defined in the DefinitionContainer of an extruder should not be defined in the global DefinitionContainer; If the value of a property is asked of the ExtruderStack and it exists in it's SettingDefinition, it will never continue asking the next stack. Definition containers are serialized (stored) to ***.def.json*** files. More information about the file format can be found [here](https://github.com/Ultimaker/Cura/wiki/Definition-Files-Explained).
+A **DefinitionContainer** is an **unsorted** set of [SettingDefinition](#SettingDefinition) objects that together form the definition of an extruder or a printer. In order to define a single 3D printer, you will need two of these profiles (one to be used in the [ExtruderStack](#ExtruderStack) and one to be used in the [GlobalStack](#GlobalStack)). Note that settings that are defined in the **DefinitionContainer** of an extruder should not be defined in the global **DefinitionContainer**; If the value of a property is asked of the ExtruderStack and it exists in it's ***SettingDefinition***, it will never continue asking the next stack. Definition containers are serialized (stored) to ***.def.json*** files. More information about the file format can be found [here](https://github.com/Ultimaker/Cura/wiki/Definition-Files-Explained).
 
 ## SettingDefinition
 
-The SettingDefinition defines a single setting (for example: "layer_height") with all its properties ("value", "min_value_warning", "label", etc). The SettingDefinition must always be inside a [DefinitionContainer](#DefinitionContainer). The SettingDefinition class contains a concept of "supported properties". These are the properties that are supported when serializing or deserializing a setting. Each property can be any of the following types: "Any", "String", "TranslatedString" and "Function"
+The **SettingDefinition** defines a single setting (for example: "layer_height") with all its properties ("value", "min_value_warning", "label", etc). The **SettingDefinition** must always be inside a [DefinitionContainer](#DefinitionContainer). The **SettingDefinition** class contains a concept of "supported properties". These are the properties that are supported when serializing or deserializing a setting. Each property can be any of the following types: "Any", "String", "TranslatedString" and "Function"
 
 ![Sample definition in a des.json file](https://github.com/5axes/ProfilePlus/blob/main/wiki/layer_height_definition.png)
 
 
 ## SettingInstance
 
-The SettingInstance keeps track of the (changed) state of a single setting (for example: "layer_height") and must be inside an [InstanceContainer](#InstanceContainer). In order to keep track of the state, it needs to know what [SettingDefinition](#SettingDefinition) it is matched with. When the value of a SettingInstance is changed, it will also notify SettingInstances that have formulas that rely on it's value.
+The **SettingInstance** keeps track of the (changed) state of a single setting (for example: "layer_height") and must be inside an [InstanceContainer](#InstanceContainer). In order to keep track of the state, it needs to know what [SettingDefinition](#SettingDefinition) it is matched with. When the value of a **SettingInstance** is changed, it will also notify **SettingInstance**s that have formulas that rely on it's value.
 
 If there are two known settings ("wall_thickness" with the value "=line_width*3" and "line_width" with the value "0.4") and the value of "line_width" is changed to be 0.5, a signal is emitted that the value of "line_width" is changed, but a signal is also emitted that the value of "wall_thickness" is changed since it's value depends on the value of "line_width".
 
