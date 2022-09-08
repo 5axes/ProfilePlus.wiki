@@ -84,7 +84,7 @@ If a user makes changes to a certain machine, but not to such a degree that it s
 ![Definition changes](https://github.com/5axes/ProfilePlus/blob/main/wiki/definition_changes.png)
 
 
-### Definition
+### Machine
 
 The machine default settings.
 
