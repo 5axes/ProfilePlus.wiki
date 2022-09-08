@@ -12,7 +12,6 @@ The list of the suppressed parameters will be displayed in a Cura message :
 ![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_material.png)
 
 
-
 # Note 
 
 **! Be careful, the deletion is direct without the possibility to cancel the action !** So it is highly recommende to duplicate your current Profile before to modify it with this plugin.
