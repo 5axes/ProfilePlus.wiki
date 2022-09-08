@@ -11,6 +11,13 @@ The list of the suppressed parameters will be displayed in a Cura message :
 
 ![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_material.png)
 
+Si le plugin n'a trouvez aucune correspondance entre les paramètres définis dans le profile Matière et vos réglages personnalisés , un message vous informera qu'aucune correspondance n'a été trouvé.
+
+![Message Error ](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_error.png)
+
+In this case refer to the [Analysis](Analysis-functions#view-custom-parameters) section of the plugin to display the current settings of your profile. Or  use the function [Analysis Active material](Analyse-functions#view-active-material) to analyse the settings defined in the material profile. 
+
+Please note! It is possible that in Cura settings associated with a Material Profile appear, such as the default printing temperature. But these settings are not necessarily defined in the Material section of the software and can be inherited from the basic definition of the printer. In these conditions the plugin will not be able to remove the necessary settings in your ***Custom settings***. For more information see the [Profiles-&-Settings](Profiles-&-Settings#material) page .
 
 # Note 
 
