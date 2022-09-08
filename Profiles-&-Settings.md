@@ -7,22 +7,24 @@ Cura uses a stacked profile system. A schematic overview of this can be seen in 
 ![schematic overview](https://github.com/5axes/ProfilePlus/blob/main/wiki/machine_instance.svg)
 
 # Settings
+
 Each of the entries in the stack (eg; User, Quality, Material, etc) describes a profile. When we want to find out how much infill percentage should be used ("infill_sparse_density"), we simply ask the extruder stack what value it has. The extruder stack will then ask each of the profiles that it has (in sequence) if they have a value for the requested setting. The first profile to give an answer will define what the result is.
 
-A slightly more complicated situation occurs when the value of a setting is defined by a function. Let's take the following example into consideration. We have a setting "foo" which value is defined by the formula "=bar / 2". This is defined in the quality profile of the left extruder. The value of "bar" is defined in the material only and is set to 50.
+A slightly more complicated situation occurs when the value of a setting is defined by a function. Let's take the following example into consideration. We have a setting "layer_thickness" which value is defined by the formula "=line_width*3". This is defined in the quality profile of the left extruder. The value of "line_width" is defined in the [quality](#quality) only and is set to 0.4.
 
-When we ask for the value of "foo", we expect to get 25 as a result. The following calls will be made in order:
+When we ask for the value of "layer_thickness", we expect to get 1.2 as a result. The following calls will be made in order:
 
-- extruder_stack.getProperty("foo", "value")
-- user.getProperty("foo", "value") -> Returns None
-- quality_changes.getProperty("foo", "value") -> Returns None
-- intent.getProperty("foo", "value") -> Returns None
-- quality.getProperty("foo", "value") -> Returns "=bar/2"
-- user.getProperty("bar", "value") -> returns None
-- quality_changes.getProperty("bar", "value) -> Returns None
-- intent.getProperty("bar", "value) -> Returns None
-- quality.getProperty("bar", "value) -> Returns None
-- material.getProperty("bar", "value) -> Returns 50
+- extruder_stack.getProperty("layer_thickness", "value") -> Returns 1.2
+- user.getProperty("layer_thickness", "value") -> Returns None
+- quality_changes.getProperty("layer_thickness", "value") -> Returns None
+- intent.getProperty("layer_thickness", "value") -> Returns None
+- quality.getProperty("layer_thickness", "value") -> Returns "=line_width*3"
+
+- user.getProperty("line_width", "value") -> returns None
+- quality_changes.getProperty("line_width", "value) -> Returns None
+- intent.getProperty("line_width", "value) -> Returns None
+- quality.getProperty("line_width", "value) -> Returns 0.4
+- material.getProperty("line_width", "value) -> Returns None
 
 ## Profiles
 
@@ -82,21 +84,24 @@ The GlobalStack is a specialized Containerstack that represents the basic / glob
 
 ### InstanceContainer
 
-An InstanceContainer is an **unsorted** set of SettingInstance objects that together form a profile. Looking at the image at the top of the page, you can see a number of InstanceContainer. "[User](#user)", "[quality_changes](#quality_changes)", etc; All of these are InstanceContainers. These will be serialized (stored) to .inst.cfg files. Instance containers can only change the "value" of a given SettingInstance!
+An InstanceContainer is an **unsorted** set of SettingInstance objects that together form a profile. Looking at the image at the top of the page, you can see a number of InstanceContainer. "[User](#user)", "[quality_changes](#quality-changes)", etc; All of these are [InstanceContainers](#InstanceContainers). These will be serialized (stored) to ***.inst.cfg*** files. Instance containers can only change the "value" of a given [SettingInstance](#SettingInstance)!
 
 ### DefinitionContainer
 
-A DefinitionContainer is an unsorted set of SettingDefinition objects that together form the definition of an extruder or a printer. In order to define a single 3D printer, you will need two of these profiles (one to be used in the ExtruderStack and one to be used in the GlobalStack). Note that settings that are defined in the DefinitionContainer of an extruder should not be defined in the global DefinitionContainer; If the value of a property is asked of the ExtruderStack and it exists in it's SettingDefinition, it will never continue asking the next stack. Definition containers are serialized (stored) to .def.json files. More information about the file format can be found [here](https://github.com/Ultimaker/Cura/wiki/Definition-Files-Explained).
+A DefinitionContainer is an **unsorted** set of [SettingDefinition](#SettingDefinition) objects that together form the definition of an extruder or a printer. In order to define a single 3D printer, you will need two of these profiles (one to be used in the [ExtruderStack](#ExtruderStack) and one to be used in the [GlobalStack](#GlobalStack)). Note that settings that are defined in the DefinitionContainer of an extruder should not be defined in the global DefinitionContainer; If the value of a property is asked of the ExtruderStack and it exists in it's SettingDefinition, it will never continue asking the next stack. Definition containers are serialized (stored) to ***.def.json*** files. More information about the file format can be found [here](https://github.com/Ultimaker/Cura/wiki/Definition-Files-Explained).
 
 ## SettingDefinition
 
-The SettingDefinition defines a single setting (for example: "layer_height") with all its properties ("value", "min_value_warning", "label", etc). The SettingDefinition must always be inside a DefinitionContainer. The SettingDefinition class contains a concept of "supported properties". These are the properties that are supported when serializing or deserializing a setting. Each property can be any of the following types: "Any", "String", "TranslatedString" and "Function"
+The SettingDefinition defines a single setting (for example: "layer_height") with all its properties ("value", "min_value_warning", "label", etc). The SettingDefinition must always be inside a [DefinitionContainer](#DefinitionContainer]. The SettingDefinition class contains a concept of "supported properties". These are the properties that are supported when serializing or deserializing a setting. Each property can be any of the following types: "Any", "String", "TranslatedString" and "Function"
+
+![Sample definition in a des.json file](https://github.com/5axes/ProfilePlus/blob/main/wiki/layer_height_definition.png)
+
 
 ## SettingInstance
 
-The SettingInstance keeps track of the (changed) state of a single setting (for example: "layer_height") and must be inside an InstanceContainer. In order to keep track of the state, it needs to know what SettingDefinition it is matched with. When the value of a SettingInstance is changed, it will also notify SettingInstances that have formulas that rely on it's value.
+The SettingInstance keeps track of the (changed) state of a single setting (for example: "layer_height") and must be inside an [InstanceContainer](#InstanceContainer). In order to keep track of the state, it needs to know what [SettingDefinition](#SettingDefinition) it is matched with. When the value of a SettingInstance is changed, it will also notify SettingInstances that have formulas that rely on it's value.
 
-If there are two known settings ("foo" with the value "=bar/2" and "bar" with the value "25") and the value of "bar" is changed to be 50, a signal is emitted that the value of "bar" is changed, but a signal is also emitted that the value of "foo" is changed since it's value depends on the value of bar.
+If there are two known settings ("wall_thickness" with the value "=line_width*3" and "line_width" with the value "0.4") and the value of "line_width" is changed to be 0.5, a signal is emitted that the value of "line_width" is changed, but a signal is also emitted that the value of "wall_thickness" is changed since it's value depends on the value of "line_width".
 
 ## Per Object stacks
 
