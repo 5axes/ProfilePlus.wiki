@@ -2,6 +2,9 @@
 ​
 View differents Profiles associated with the current printer.
 
+![Menu](https://github.com/5axes/ProfilePlus/blob/main/wiki/menu.png)
+
+
 ## View Custom Parameters
 
 View the parameters defined by the user.
