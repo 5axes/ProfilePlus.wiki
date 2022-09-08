@@ -18,7 +18,7 @@ If your current settings do not contain any custom settings (which can happen if
 
 ![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_warning.png)
 
-
+In this case refer to the [Analysis](Analysis-functions#view-custom-parameters) section of the plugin to display the current settings of your profile.
 
 # Note 
 
