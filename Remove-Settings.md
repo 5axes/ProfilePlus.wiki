@@ -1,6 +1,5 @@
-If you are an expert, you can also use the function **Remove Settings** to activate the windows where you will have every parameters set in your current profile ([Quality_Change](Profiles-&-Settings#quality-changes)).
+If you are an expert, you can use the function **Remove Settings** to activate the windows where you will have every parameters set in your current profile ([Quality_Change](Profiles-&-Settings#quality-changes)).
 
-​
 
 ![Reset](https://github.com/5axes/ProfilePlus/blob/main/wiki/reset.png)
 
