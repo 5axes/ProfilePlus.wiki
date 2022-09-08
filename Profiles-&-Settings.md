@@ -13,16 +13,16 @@ A slightly more complicated situation occurs when the value of a setting is defi
 
 When we ask for the value of "foo", we expect to get 25 as a result. The following calls will be made in order:
 
-extruder_stack.getProperty("foo", "value")
-user.getProperty("foo", "value") -> Returns None
-quality_changes.getProperty("foo", "value") -> Returns None
-intent.getProperty("foo", "value") -> Returns None
-quality.getProperty("foo", "value") -> Returns "=bar/2"
-user.getProperty("bar", "value") -> returns None
-quality_changes.getProperty("bar", "value) -> Returns None
-intent.getProperty("bar", "value) -> Returns None
-quality.getProperty("bar", "value) -> Returns None
-material.getProperty("bar", "value) -> Returns 50
+- extruder_stack.getProperty("foo", "value")
+- user.getProperty("foo", "value") -> Returns None
+- quality_changes.getProperty("foo", "value") -> Returns None
+- intent.getProperty("foo", "value") -> Returns None
+- quality.getProperty("foo", "value") -> Returns "=bar/2"
+- user.getProperty("bar", "value") -> returns None
+- quality_changes.getProperty("bar", "value) -> Returns None
+- intent.getProperty("bar", "value) -> Returns None
+- quality.getProperty("bar", "value) -> Returns None
+- material.getProperty("bar", "value) -> Returns 50
 
 ## Profiles
 
