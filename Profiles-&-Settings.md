@@ -92,7 +92,7 @@ A DefinitionContainer is an **unsorted** set of [SettingDefinition](#SettingDefi
 
 ## SettingDefinition
 
-The SettingDefinition defines a single setting (for example: "layer_height") with all its properties ("value", "min_value_warning", "label", etc). The SettingDefinition must always be inside a [DefinitionContainer](#DefinitionContainer]. The SettingDefinition class contains a concept of "supported properties". These are the properties that are supported when serializing or deserializing a setting. Each property can be any of the following types: "Any", "String", "TranslatedString" and "Function"
+The SettingDefinition defines a single setting (for example: "layer_height") with all its properties ("value", "min_value_warning", "label", etc). The SettingDefinition must always be inside a [DefinitionContainer](#DefinitionContainer). The SettingDefinition class contains a concept of "supported properties". These are the properties that are supported when serializing or deserializing a setting. Each property can be any of the following types: "Any", "String", "TranslatedString" and "Function"
 
 ![Sample definition in a des.json file](https://github.com/5axes/ProfilePlus/blob/main/wiki/layer_height_definition.png)
 
