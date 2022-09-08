@@ -1,6 +1,5 @@
-[Original Source](https://github.com/Ultimaker/Cura/wiki/Profiles-&-Settings)
-
-Author : Jaime van Kessel / Ultimaker
+[Original Source](https://github.com/Ultimaker/Cura/wiki/Profiles-&-Settings) from : Jaime van Kessel / Ultimaker
+Modified by : 5@xes 
 
 Cura uses a stacked profile system. A schematic overview of this can be seen in the image below. 
 
@@ -60,17 +59,30 @@ Existing Intent Profiles for an Ultimaker S3 can be seen in the image below.
 
 Quality profiles hold the resolution of the print by setting the layer height. Since all extruders must have the same layer height, this value is set in the global_stack part of the quality.
 
+![Quality](https://github.com/5axes/ProfilePlus/blob/main/wiki/quality.png)
+
+This settings are known to Cura users as the ***"Standard Default Profiles"***. They are generally of the type "Fast", "Extrafast", "Fine", "Extra Fine", "Draft", "Coarse". Defined in connection with a printer, it is often the source of problems of exchanges of "Profile" between users or versions. Indeed if the Quality Profile does not exist or no longer exists following an update of the printer definition, Cura will not be able to link the user profile to the active printer.
+
 ### Material
 
 Hold all the settings as defined by the active material.
+
+The material settings are visible in the material management of Cura. Note that not all settings you see in this part of the software are necessarily related to the **Material profile**. Generally only the parameters with the **circular reset icon** are stored in this part. The other values comes from the settings defined in the default parameters of the printer or its variants.
+
+![Material](https://github.com/5axes/ProfilePlus/blob/main/wiki/material_settings.png)
 
 ### Variant
 
 The variant, in case of the extruder, hold settings that have to do with nozzle size or specific settings that relate to this.
 
+![Variant nozzle size](https://github.com/5axes/ProfilePlus/blob/main/wiki/variant.png)
+
 ### Definition changes
 
 If a user makes changes to a certain machine, but not to such a degree that it should be considered an entirely new type of machines, the settings are stored here.
+
+![Definition changes](https://github.com/5axes/ProfilePlus/blob/main/wiki/definition_changes.png)
+
 
 ### Definition
 
