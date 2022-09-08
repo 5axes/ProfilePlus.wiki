@@ -1,3 +1,7 @@
+[Original Source](https://github.com/Ultimaker/Cura/wiki/Profiles-&-Settings)
+
+Author : Jaime van Kessel / Ultimaker
+
 Cura uses a stacked profile system. A schematic overview of this can be seen in the image below. 
 
 ![schematic overview](https://github.com/5axes/ProfilePlus/blob/main/wiki/machine_instance.svg)
