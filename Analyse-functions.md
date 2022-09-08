@@ -1,6 +1,6 @@
 # Menu
 ​
-View differents Profiles associated with the current printer.
+Output as an HTML page differents Profiles associated with the current printer , then open it to visualize these settings.
 
 ![Menu](https://github.com/5axes/ProfilePlus/blob/main/wiki/menu.png)
 
