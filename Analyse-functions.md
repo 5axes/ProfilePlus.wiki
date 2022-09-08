@@ -1,6 +1,6 @@
 # Menu
 ​
-View and compare the differents Profiles associated with the current printer.
+View differents Profiles associated with the current printer.
 
 ## View Custom Parameters
 
