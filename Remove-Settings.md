@@ -1,5 +1,7 @@
-If you are an expert, you can also use the function **Remove Settings** to activate the windows where you will have every parameters set in your current profile (Quality_Change).
+If you are an expert, you can also use the function **Remove Settings** to activate the windows where you will have every parameters set in your current profile ([Quality_Change](Profiles-&-Settings#quality-changes)).
+
 ​
+
 ![Reset](https://github.com/5axes/ProfilePlus/blob/main/wiki/reset.png)
 
 ​
@@ -10,6 +12,13 @@ The list of the suppressed parameters will be displayed in a Cura message :
 
 ​
 ![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message.png)
+
+
+If your current settings do not contain any custom settings (which can happen if you are on the original default settings for example). The software will inform you with the following message that it cannot display any settings to be deleted. 
+
+![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_warning.png)
+
+
 
 # Note 
 
