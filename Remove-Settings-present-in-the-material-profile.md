@@ -11,7 +11,7 @@ The list of the suppressed parameters will be displayed in a Cura message :
 
 ![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_material.png)
 
-Si le plugin n'a trouvez aucune correspondance entre les paramètres définis dans le profile Matière et vos réglages personnalisés , un message vous informera qu'aucune correspondance n'a été trouvé.
+If the plugin has found no match between the parameters defined in the Material profile and your custom settings, a message will inform you that no match was found.
 
 ![Message Error ](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_error.png)
 
