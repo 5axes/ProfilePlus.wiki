@@ -20,6 +20,7 @@ When we ask for the value of "layer_thickness", we expect to get 1.2 as a result
 - intent.getProperty("layer_thickness", "value") -> Returns None
 - quality.getProperty("layer_thickness", "value") -> Returns "=line_width*3"
 
+
 - user.getProperty("line_width", "value") -> returns None
 - quality_changes.getProperty("line_width", "value) -> Returns None
 - intent.getProperty("line_width", "value) -> Returns None
