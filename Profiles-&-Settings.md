@@ -109,4 +109,4 @@ Schematic drawing of PerObjectStacks
 
 ![Schematic drawing of PerObjectStacks](https://github.com/5axes/ProfilePlus/blob/main/wiki/PerObjectStack.png)
 
-It's also possible for 3D models to have specific setting overrides set per model. Only settings that have the property "settable_per_mesh" set to true can be modified in this way. Each CuraSceneNode will automatically have a ContainerStack, which only contains a single InstanceContainer, created for it. It can be accessed by calling node.callDecoration("getStack")
+It's also possible for 3D models to have specific setting overrides set per model. Only settings that have the property "settable_per_mesh" set to true can be modified in this way. Each CuraSceneNode will automatically have a ContainerStack, which only contains a single InstanceContainer, created for it. 
