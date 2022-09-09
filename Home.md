@@ -2,7 +2,7 @@
 
 The plugin allows to delete parameters defined in a profile. 
 
-**! Be careful, the deletion is direct without the possibility to cancel the action !**
+**!Be careful, the change is immediate without the possibility to cancel the action !**
 
 ![Caution](https://github.com/5axes/ProfilePlus/blob/main/images/caution.png)
 
