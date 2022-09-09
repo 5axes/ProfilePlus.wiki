@@ -21,7 +21,7 @@ In this case refer to the [Analysis](Analysis-functions#view-custom-parameters) 
 
 # Note 
 
-**! Be careful, the deletion is direct without the possibility to cancel the action !** So it is highly recommended before to make any modification, to duplicate your current Profile before to modify it with this plugin.
+**! Be careful, the change is immediate without the possibility to cancel the action !** So it is highly recommended before to make any modification, to duplicate your current Profile before to modify it with this plugin.
 
 ![Duplicate](https://github.com/5axes/ProfilePlus/blob/main/wiki/duplicate.png)
 
