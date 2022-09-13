@@ -4,7 +4,7 @@
 
 First of all you must activate the profile you want to edit.
 
-Then use the function **Remove Settings present in the Machine Materials profiles** to delete every parameters set in your current profile which are also present in the default Machine Materials Profile.
+Then use the function **Remove Settings present in the Machine Materials profiles** to delete every parameters set in your current profile which are also present in the **generic Machine Materials Profiles**.
 
 ![Menu](https://github.com/5axes/ProfilePlus/blob/main/wiki/generic_materials.png)
 
