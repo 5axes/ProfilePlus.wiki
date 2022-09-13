@@ -17,7 +17,7 @@ If the plugin has found no match between the parameters defined in the Material 
 
 ![Message Error ](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_error.png)
 
-In this case refer to the [Analysis](Analysis-functions#View-Machine-Materials) section of the plugin to display the current settings of the machine generic material profiles. 
+In this case refer to the [Analysis](Analysis-functions#view-machine-materials) section of the plugin to display the current settings of the machine generic material profiles. 
 
 # Note 
 
