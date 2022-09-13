@@ -17,6 +17,9 @@ View the parameters defined in the material definition
 
 ![View Active Material](https://github.com/5axes/ProfilePlus/blob/main/wiki/analyse_material.png)
 
+##  View Machine Materials
+
+ View the parameter defined in the default machine Materials and also the list of the default machine materials.
 
 ## View Active Profile
 
