@@ -42,6 +42,10 @@ In this case the parameters are defined with the method **extruderValueFromConta
 
 4 is in this case the material_container_index.
 
+After this modification the modified parameter should appear as defined with the code **extruderValueFromContainer**.
+
+![linked parameter](https://github.com/5axes/ProfilePlus/blob/main/wiki/linked_parameter.png)
+
 
 ### Remove Settings
 
