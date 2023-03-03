@@ -36,6 +36,13 @@ The list of the suppressed parameters will be displayed in a Cura message :
 
 ![Duplicate](https://github.com/5axes/ProfilePlus/blob/main/wiki/duplicate.png)
 
+### Test Settings to remove
+
+This Function gives to the possibility to test the settings parameters you have to remove in your profile to keep back the mechanism inherited from the material definition.
+
+A message show you the list of parameters  that the next functions will remove from your profile.
+
+![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_test_settings.png)
 
 ### Remove Settings present in the Machine Materials profiles
 
