@@ -32,6 +32,16 @@ The list of the suppressed parameters will be displayed in a Cura message :
 
 ![Duplicate](https://github.com/5axes/ProfilePlus/blob/main/wiki/duplicate.png)
 
+### Link Settings present in the material profile
+
+Link the settings present in the Material definition with your current settings.
+
+In this case the parameters are defined with the method **extruderValueFromContainer** in the profile definition (*.cfg files in the quality_changes folder).
+
+	material_print_temperature = =extruderValueFromContainer(extruder_nr,"material_print_temperature",4)   
+
+4 is in this case the material_container_index.
+
 
 ### Remove Settings
 
