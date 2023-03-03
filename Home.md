@@ -22,7 +22,15 @@ It also  allows you to delete in the active profile some parameters already defi
 
 First of all you must activate the profile you want to edit.
 
-Then use the oneof the following functions : 
+Then use the one of the following functions : 
+
+### Test Settings to remove
+
+This Function gives to the possibility to test the settings parameters you have to remove in your profile to keep back the mechanism inherited from the material definition.
+
+A message show you the list of parameters  that the next functions will remove from your profile.
+
+![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_test_settings.png)
 
 ### Remove Settings present in the material profile
 
@@ -35,14 +43,6 @@ The list of the suppressed parameters will be displayed in a Cura message :
 **! Be careful, the deletion is direct without the possibility to cancel the action !** So it is highly recommende to duplicate your current Profile before to modify it with this plugin.
 
 ![Duplicate](https://github.com/5axes/ProfilePlus/blob/main/wiki/duplicate.png)
-
-### Test Settings to remove
-
-This Function gives to the possibility to test the settings parameters you have to remove in your profile to keep back the mechanism inherited from the material definition.
-
-A message show you the list of parameters  that the next functions will remove from your profile.
-
-![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_test_settings.png)
 
 ### Remove Settings present in the Machine Materials profiles
 
