@@ -45,7 +45,7 @@ The list of the suppressed parameters will be displayed in a Cura message :
 
 ![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message.png)
 
-### Analyse functions
+### [Analyse functions](https://github.com/5axes/ProfilePlus/wiki/Analyse-functions)
 
 - View Custom Parameters : View the parameters defined by the user.
 - View Active Material : View the parameters defined in the material definition
