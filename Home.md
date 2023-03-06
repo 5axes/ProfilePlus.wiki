@@ -42,7 +42,7 @@ The list of the suppressed parameters will be displayed in a Cura message :
 ![Duplicate](https://github.com/5axes/ProfilePlus/blob/main/wiki/duplicate.png)
 
 
-Description of the available function :
+Description of the available functions :
 
 ### Test Settings to remove
 
