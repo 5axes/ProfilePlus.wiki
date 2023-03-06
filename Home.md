@@ -36,7 +36,7 @@ The list of the suppressed parameters will be displayed in a Cura message :
 
 ![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_material.png)
 
-Then use one of the following functions : 
+Description of the available function :
 
 ### Test Settings to remove
 
