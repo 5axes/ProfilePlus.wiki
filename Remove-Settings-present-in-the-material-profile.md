@@ -5,6 +5,18 @@
 
 First of all you must activate the profile you want to edit.
 
+Then use the function **Material Settings** to analyse the parameters of your profile then delete every parameters set in your current profile which are also present in the active Material settings. This Function gives to the possibility to test the settings parameters you have to remove in your profile to keep back the mechanism inherited from the material definition.
+
+The list of the  parameters  present in the profile and in your Material Settings will be displayed in this windows :
+
+![Analyse result](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_test_settings.png)
+
+Then you use the button :
+
+- **Remove Parameters** : Delete every parameters set in your current profile which are also present in the active Material settings.
+- **Remove Materials Parameters** : Delete every parameters set in your current profile which are also present in the material definition associated with this machine.
+- **Link Parameters** : Link the settings present in the Material definition with your current settings by using the **extruderValueFromContainer** instruction.
+
 Then use the function **Remove Settings present in the material profile** to delete every parameters set in your current profile which are also present in the active [Material settings](Profiles-&-Settings#material).
 
 The list of the suppressed parameters will be displayed in a Cura message :
