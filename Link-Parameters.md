@@ -15,11 +15,11 @@ Then use the button **Link Parameters** : Link the settings present in the Mater
 
 The list of the linked parameters will be displayed in a Cura message :
 
-![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_material.png)
+![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_link.png)
 
 If the plugin has found no match between the parameters defined in the Material profile and your custom settings, a message will inform you that no match was found.
 
-![Message Error ](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_error.png)
+![Message Error ](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_error_link.png)
 
 In this case refer to the [Analysis](Analysis-functions#view-custom-parameters) section of the plugin to display the current settings of your profile. Or  use the function [Analysis Active material](Analyse-functions#view-active-material) to analyse the settings defined in the material profile. 
 
