@@ -11,7 +11,21 @@ The list of the  parameters  present in the profile and in your Material Setting
 
 ![Analyse result](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_test_settings.png)
 
-Then use the button **Link Parameters** : Link the settings present in the Material definition with your current settings by using the **extruderValueFromContainer** instruction.
+Then use the button **Link Parameters** : To link the settings present in the Material definition with your current settings by using the **extruderValueFromContainer** instruction.
+
+In this case the parameters are defined with the method **extruderValueFromContainer** in the profile definition (*.cfg files in the quality_changes folder).
+
+	material_print_temperature = =extruderValueFromContainer(extruder_nr,"material_print_temperature",4)   
+
+4 is in this case the material_container_index.
+
+After this modification the modified parameter should appear as defined with the code **extruderValueFromContainer**.
+
+![linked parameter](https://github.com/5axes/ProfilePlus/blob/main/wiki/linked_parameter.png)
+
+After the modifications, the parameters are still visible in the list but should be listed as **Parameters with linked Definition**.
+
+![List of linked parameters](https://github.com/5axes/ProfilePlus/blob/main/wiki/test_settings_link.png)
 
 The list of the linked parameters will be displayed in a Cura message :
 
