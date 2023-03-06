@@ -23,13 +23,15 @@ After this modification the modified parameter should appear as defined with the
 
 ![linked parameter](https://github.com/5axes/ProfilePlus/blob/main/wiki/linked_parameter.png)
 
+The list of the linked parameters will be displayed in a Cura message :
+
+![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_link.png)
+
+
 After the modifications, the parameters are still visible in the list but should be listed as **Parameters with linked Definition**.
 
 ![List of linked parameters](https://github.com/5axes/ProfilePlus/blob/main/wiki/test_settings_link.png)
 
-The list of the linked parameters will be displayed in a Cura message :
-
-![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_link.png)
 
 If the plugin has found no match between the parameters defined in the Material profile and your custom settings, a message will inform you that no match was found.
 
