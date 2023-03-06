@@ -22,6 +22,22 @@ It also  allows you to delete in the active profile some parameters already defi
 
 First of all you must activate the profile you want to edit.
 
+Then use the function **Material Settings** to analyse the parameters of your profile then delete every parameters set in your current profile which are also present in the active Material settings.
+
+The list of the  parameters  present in the profile and in your Material Settings will be displayed in this windows :
+
+![Analyse result](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_test_settings.png)
+
+Then you can use the button :
+
+- Remove Parameters : Delete every parameters set in your current profile which are also present in the active Material settings.
+- Remove Materials Parameters : Delete every parameters set in your current profile which are also present in the material definition associated with this machine.
+- Link Parameters : Link the settings present in the Material definition with your current settings by using the **extruderValueFromContainer** instruction.
+
+The list of the suppressed parameters will be displayed in a Cura message :
+
+![Message](./images/message_material.png)
+
 Then use one of the following functions : 
 
 ### Test Settings to remove
@@ -32,7 +48,7 @@ A message show you the list of parameters  that the next functions will remove f
 
 ![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_test_settings.png)
 
-### Remove Settings present in the material profile
+### Remove Parameters
 
 **Remove Settings present in the material profile** to delete every parameters set in your current profile which are also present in the active Material settings.
 
@@ -44,11 +60,11 @@ The list of the suppressed parameters will be displayed in a Cura message :
 
 ![Duplicate](https://github.com/5axes/ProfilePlus/blob/main/wiki/duplicate.png)
 
-### Remove Settings present in the Machine Materials profiles
+### Remove Materials Parameters
 
 Remove Settings present in the every material profiles to delete every parameters set in your current profile which are also present in the material definition associated with this machine.
 
-### Link Settings present in the material profile
+### Link Parameters
 
 Link the settings present in the Material definition with your current settings.
 
