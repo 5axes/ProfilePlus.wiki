@@ -6,7 +6,7 @@ The plugin allows to delete parameters defined in a profile.
 
 ![Caution](https://github.com/5axes/ProfilePlus/blob/main/images/caution.png)
 
-## Purpose of the plugin
+# Purpose of the plugin
 
 There are often requests for the possibility of defining, for example, a ***Default printing temperature*** in the material definition and to avoid that the profile parameters overwrite this value. The problem is that the custom profile settings overwrite this data. The only solution I know is to edit the profile manualy via a text editor and delete the unnecessary parameter.
 
@@ -14,12 +14,13 @@ To avoid this issue, I've designed this Plugin to allows you to delete automatic
 
 It also  allows you to delete in the active profile some parameters already defined. 
 
-## How to use
+# How to use
 
 ![Menu](https://github.com/5axes/ProfilePlus/blob/main/wiki/menu.png)
 
 First of all you must activate the profile you want to edit.
 
+## Material Settings
 Then use the function **Material Settings** to analyse the parameters of your profile then delete every parameters set in your current profile which are also present in the active Material settings. This Function gives to the possibility to test the settings parameters you have to remove in your profile to keep back the mechanism inherited from the material definition.
 
 The list of the  parameters  present in the profile and in your Material Settings will be displayed in this windows :
@@ -75,7 +76,8 @@ After the modifications, the parameters are still visible in the list but should
 
 ![List of linked parameters](https://github.com/5axes/ProfilePlus/blob/main/wiki/test_settings_link.png)
 
-### Remove Settings
+
+## Remove Settings
 
 If you are an expert, you can also use the function **Remove Settings** to activate the windows where you will have every parameters set in your current profile.
 
