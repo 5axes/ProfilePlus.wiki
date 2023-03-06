@@ -20,7 +20,7 @@ It also  allows you to delete in the active profile some parameters already defi
 
 First of all you must activate the profile you want to edit.
 
-Then use the function **Material Settings** to analyse the parameters of your profile then delete every parameters set in your current profile which are also present in the active Material settings.
+Then use the function **Material Settings** to analyse the parameters of your profile then delete every parameters set in your current profile which are also present in the active Material settings. This Function gives to the possibility to test the settings parameters you have to remove in your profile to keep back the mechanism inherited from the material definition.
 
 The list of the  parameters  present in the profile and in your Material Settings will be displayed in this windows :
 
@@ -43,15 +43,7 @@ The list of the suppressed parameters will be displayed in a Cura message :
 
 
 Description of the available functions :
-
-### Test Settings to remove
-
-This Function gives to the possibility to test the settings parameters you have to remove in your profile to keep back the mechanism inherited from the material definition.
-
-A message show you the list of parameters  that the next functions will remove from your profile.
-
-![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_test_settings.png)
-
+ 
 ### Remove Parameters
 
 **Remove Settings present in the material profile** to delete every parameters set in your current profile which are also present in the active Material settings.
