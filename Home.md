@@ -14,8 +14,6 @@ To avoid this issue, I've designed this Plugin to allows you to delete automatic
 
 It also  allows you to delete in the active profile some parameters already defined. 
 
-
-
 ## How to use
 
 ![Menu](https://github.com/5axes/ProfilePlus/blob/main/wiki/menu.png)
@@ -78,6 +76,9 @@ After this modification the modified parameter should appear as defined with the
 
 ![linked parameter](https://github.com/5axes/ProfilePlus/blob/main/wiki/linked_parameter.png)
 
+After the modifications, the parameters are still visible in the list but should be listed as **Parameters with linked Definition**.
+
+![List of linked parameters](https://github.com/5axes/ProfilePlus/blob/main/wiki/test_settings_link.png)
 
 ### Remove Settings
 
