@@ -34,7 +34,7 @@ Then you can use the button :
 
 The list of the suppressed parameters will be displayed in a Cura message :
 
-![Message](./images/message_material.png)
+![Message](https://github.com/5axes/ProfilePlus/blob/main/wiki/message_material.png)
 
 Then use one of the following functions : 
 
