@@ -6,10 +6,10 @@ After you have activated the function you should get this message :
 
 ![Master profile template](https://github.com/5axes/ProfilePlus/blob/main/wiki/result_update.png)
 
-Si le profil correspondant n'existe pas alors le programme renverra le message suivant : 
+If the corresponding profile does not exist then the program will return the following message : 
 
 ![Master profile template](https://github.com/5axes/ProfilePlus/blob/main/wiki/result_update_not_found.png)
 
-De même si le champ "Master Profile Template" n'est pas renseigné alors vous devriez voir apparaitre le message : 
+Also if the "Master Profile Template" field is not filled in then you should see the message : 
 
 ![Master profile template](https://github.com/5axes/ProfilePlus/blob/main/wiki/result_update_invalide.png)
