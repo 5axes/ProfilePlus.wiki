@@ -17,9 +17,11 @@ In this case the parameters are defined with the method **extruderValueFromConta
 
 	material_print_temperature = =extruderValueFromContainer(extruder_nr,"material_print_temperature",4)   
 
-4 is in this case the material_container_index.
+**4** is in this case the material_container_index.
 
 After this modification the modified parameter should appear as defined with the code **extruderValueFromContainer**.
+
+**Note :** With this modification the linked parameter should be immediatly linked with the material values.
 
 ![linked parameter](https://github.com/5axes/ProfilePlus/blob/main/wiki/linked_parameter.png)
 
