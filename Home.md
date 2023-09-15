@@ -95,6 +95,12 @@ Update the settings of your profile according to the parameters set in a Master 
 
 ![Master profile template](https://github.com/5axes/ProfilePlus/blob/main/wiki/master_profile_template.png)
 
+### Discard or Keep Change
+
+Call the Cura native **Discard or Keep Change** Function
+
+![Discard or Keep Change](https://github.com/5axes/ProfilePlus/blob/main/wiki/discard_keep_change.png)
+
 ## [Analyse functions](https://github.com/5axes/ProfilePlus/wiki/Analyse-functions)
 
 - View Custom Parameters : View the parameters defined by the user.
